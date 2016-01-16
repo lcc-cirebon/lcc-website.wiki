@@ -1,0 +1,1 @@
+Ringkasan informasi dasar cara memulai git untuk pemula mengarah ke halaman ini.
