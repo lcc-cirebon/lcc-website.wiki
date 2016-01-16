@@ -1,0 +1,1 @@
+Di halaman ini berisikan panduan ringkas menginstall Jekyll di Windows **dalam Bahasa Indonesia**. Sebelum memulai, perlu diketahui: sudah ada panduan/dokumentasi cara menginstall [Jekyll di Windows (Bahasa Inggris)](http://jekyllrb.com/docs/windows/#installation). 
